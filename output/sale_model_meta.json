@@ -1,15 +1,15 @@
 {
   "canonical_version": "sale_v1",
-  "trained_at": "2026-12-07T22:27:16",
+  "trained_at": "2026-12-08T21:05:16",
   "db_source": "output/sales.db",
-  "n_train": 6558,
-  "n_test": 2186,
+  "n_train": 6536,
+  "n_test": 2179,
   "n_features": 34,
   "target": "log1p(asking_price), inverse expm1",
   "metrics": {
-    "r2": 0.8368155945409034,
-    "mae": 736286.8872727014,
-    "median_ape": 0.20336830555555596
+    "r2": 0.8362942957449907,
+    "mae": 726434.4946721547,
+    "median_ape": 0.2091653645833338
   },
   "seed": 42,
   "xgb_params": {
