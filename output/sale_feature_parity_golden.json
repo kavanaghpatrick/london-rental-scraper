@@ -60,7 +60,7 @@
         "property_type": "Flat",
         "address": "Chester Square, London, SW1X"
       },
-      "prediction_price": 2440502.75,
+      "prediction_price": 2361368.25,
       "features": {
         "bedrooms": 3.0,
         "bathrooms": 2.0,
@@ -108,7 +108,7 @@
         "property_type": "Flat",
         "address": "A Street, London, SE15"
       },
-      "prediction_price": 1634469.5,
+      "prediction_price": 1533706.25,
       "features": {
         "bedrooms": 3.0,
         "bathrooms": 2.0,
@@ -156,7 +156,7 @@
         "property_type": "Flat",
         "address": "Eaton Square, London, SW1W"
       },
-      "prediction_price": 3586989.0,
+      "prediction_price": 3848670.25,
       "features": {
         "bedrooms": 4.0,
         "bathrooms": 3.0,
@@ -204,7 +204,7 @@
         "property_type": "Town House",
         "address": "A Road, London, SW3"
       },
-      "prediction_price": 5755914.5,
+      "prediction_price": 5709096.0,
       "features": {
         "bedrooms": 5.0,
         "bathrooms": 4.0,
@@ -219,7 +219,7 @@
         "bed_bath_interaction": 20.0,
         "is_prime_postcode": 1.0,
         "prestige_tier": 0.0,
-        "district_freq": 0.0536106296938186,
+        "district_freq": 0.053495089543616405,
         "is_house": 1.0,
         "is_flat": 0.0,
         "is_new_build": 0.0,
@@ -252,7 +252,7 @@
         "property_type": "Penthouse",
         "address": "A Street, London, W1"
       },
-      "prediction_price": 4569376.5,
+      "prediction_price": 4014456.75,
       "features": {
         "bedrooms": 3.0,
         "bathrooms": 3.0,
@@ -276,7 +276,7 @@
         "is_huge": 0.0,
         "has_ensuite_each": 1.0,
         "high_bathroom_count": 0.0,
-        "postcode_area_freq": 0.2730213749277874,
+        "postcode_area_freq": 0.272790294627383,
         "is_penthouse": 1.0,
         "is_maisonette": 0.0,
         "is_terraced": 0.0,
@@ -301,7 +301,7 @@
         "address": "A Street, London, SW3",
         "is_new_build": 1
       },
-      "prediction_price": 1638824.25,
+      "prediction_price": 1696522.0,
       "features": {
         "bedrooms": 2.0,
         "bathrooms": 2.0,
@@ -316,7 +316,7 @@
         "bed_bath_interaction": 4.0,
         "is_prime_postcode": 1.0,
         "prestige_tier": 0.0,
-        "district_freq": 0.0536106296938186,
+        "district_freq": 0.053495089543616405,
         "is_house": 0.0,
         "is_flat": 1.0,
         "is_new_build": 1.0,
@@ -349,7 +349,7 @@
         "property_type": "Flat",
         "address": "Somewhere, London"
       },
-      "prediction_price": 650366.5625,
+      "prediction_price": 652300.875,
       "features": {
         "bedrooms": 2.0,
         "bathrooms": 1.0,
@@ -364,7 +364,7 @@
         "bed_bath_interaction": 2.0,
         "is_prime_postcode": 0.0,
         "prestige_tier": 0.0,
-        "district_freq": 0.18370883882149047,
+        "district_freq": 0.18393991912189486,
         "is_house": 0.0,
         "is_flat": 1.0,
         "is_new_build": 0.0,
@@ -373,7 +373,7 @@
         "is_huge": 0.0,
         "has_ensuite_each": 0.0,
         "high_bathroom_count": 0.0,
-        "postcode_area_freq": 0.18370883882149047,
+        "postcode_area_freq": 0.18393991912189486,
         "is_penthouse": 0.0,
         "is_maisonette": 0.0,
         "is_terraced": 0.0,
@@ -397,7 +397,7 @@
         "property_type": "Flat",
         "address": "Nowhere, ZZ9 9ZZ"
       },
-      "prediction_price": 686736.0625,
+      "prediction_price": 619116.3125,
       "features": {
         "bedrooms": 2.0,
         "bathrooms": 1.0,
@@ -445,7 +445,7 @@
         "property_type": "Studio",
         "address": "A Street, London, W2"
       },
-      "prediction_price": 456112.78125,
+      "prediction_price": 398352.40625,
       "features": {
         "bedrooms": 1.0,
         "bathrooms": 1.0,
@@ -469,7 +469,7 @@
         "is_huge": 0.0,
         "has_ensuite_each": 1.0,
         "high_bathroom_count": 0.0,
-        "postcode_area_freq": 0.2730213749277874,
+        "postcode_area_freq": 0.272790294627383,
         "is_penthouse": 0.0,
         "is_maisonette": 0.0,
         "is_terraced": 0.0,
@@ -493,7 +493,7 @@
         "property_type": "House",
         "address": "A Road, London, NW3"
       },
-      "prediction_price": 6800583.5,
+      "prediction_price": 7092831.0,
       "features": {
         "bedrooms": 6.0,
         "bathrooms": 5.0,
@@ -541,7 +541,7 @@
         "property_type": "Maisonette",
         "address": "A Street, London, W8"
       },
-      "prediction_price": 2277570.75,
+      "prediction_price": 2330690.25,
       "features": {
         "bedrooms": 3.0,
         "bathrooms": 2.0,
@@ -556,7 +556,7 @@
         "bed_bath_interaction": 6.0,
         "is_prime_postcode": 1.0,
         "prestige_tier": 0.0,
-        "district_freq": 0.045984979780473716,
+        "district_freq": 0.04586943963027152,
         "is_house": 0.0,
         "is_flat": 1.0,
         "is_new_build": 0.0,
@@ -565,7 +565,7 @@
         "is_huge": 0.0,
         "has_ensuite_each": 0.0,
         "high_bathroom_count": 0.0,
-        "postcode_area_freq": 0.2730213749277874,
+        "postcode_area_freq": 0.272790294627383,
         "is_penthouse": 0.0,
         "is_maisonette": 1.0,
         "is_terraced": 0.0,
@@ -589,7 +589,7 @@
         "property_type": "Flat",
         "address": "Some Road, London, SW3"
       },
-      "prediction_price": 2578806.0,
+      "prediction_price": 2730680.25,
       "features": {
         "bedrooms": 3.0,
         "bathrooms": 2.0,
@@ -604,7 +604,7 @@
         "bed_bath_interaction": 6.0,
         "is_prime_postcode": 1.0,
         "prestige_tier": 0.0,
-        "district_freq": 0.0536106296938186,
+        "district_freq": 0.053495089543616405,
         "is_house": 0.0,
         "is_flat": 1.0,
         "is_new_build": 0.0,
@@ -639,7 +639,7 @@
         "latitude": 51.49,
         "longitude": -0.16
       },
-      "prediction_price": 1953132.0,
+      "prediction_price": 1930717.875,
       "features": {
         "bedrooms": 2.0,
         "bathrooms": 2.0,
@@ -654,7 +654,7 @@
         "bed_bath_interaction": 4.0,
         "is_prime_postcode": 1.0,
         "prestige_tier": 0.0,
-        "district_freq": 0.056152512998266894,
+        "district_freq": 0.0560369728480647,
         "is_house": 0.0,
         "is_flat": 1.0,
         "is_new_build": 0.0,
@@ -688,7 +688,7 @@
         "address": "A Street, London, W11",
         "price_qualifier": "POA"
       },
-      "prediction_price": 4063331.75,
+      "prediction_price": 4161123.0,
       "features": {
         "bedrooms": 4.0,
         "bathrooms": 3.0,
@@ -712,7 +712,7 @@
         "is_huge": 0.0,
         "has_ensuite_each": 0.0,
         "high_bathroom_count": 0.0,
-        "postcode_area_freq": 0.2730213749277874,
+        "postcode_area_freq": 0.272790294627383,
         "is_penthouse": 0.0,
         "is_maisonette": 0.0,
         "is_terraced": 0.0,
@@ -736,7 +736,7 @@
         "property_type": "Flat",
         "address": "A Street, London, SW10"
       },
-      "prediction_price": 334661.4375,
+      "prediction_price": 300203.40625,
       "features": {
         "bedrooms": 2.0,
         "bathrooms": 1.0,
